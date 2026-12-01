@@ -1,5 +1,6 @@
 import React, { useState } from 'react';
 import { Coins, Flame, LogIn, LogOut, Trophy, Volume2, VolumeX } from 'lucide-react';
+import { Analytics } from '@vercel/analytics/react';
 import { ErrorBoundary } from '@/src/components/ErrorBoundary';
 import { GameStoreProvider, useGameStore } from '@/src/lib/gameStore';
 import { PuzzleType } from '@/src/lib/dailyUtils';
@@ -233,6 +234,7 @@ export default function App() {
     <ErrorBoundary>
       <GameStoreProvider>
         <FolioGamesShell />
+        <Analytics />
       </GameStoreProvider>
     </ErrorBoundary>
   );
