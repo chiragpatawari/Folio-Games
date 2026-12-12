@@ -12,7 +12,7 @@ import { OfflineIndicator } from '@/src/components/OfflineIndicator';
 
 type AppTab = 'daily' | 'leaderboard' | 'create' | 'shop';
 
-function FolioGamesShell() {
+function FollioGamesShell() {
   const [activeTab, setActiveTab] = useState<AppTab>('daily');
   const [activePuzzle, setActivePuzzle] = useState<PuzzleType | null>(null);
   const {
