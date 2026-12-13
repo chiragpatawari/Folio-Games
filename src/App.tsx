@@ -46,7 +46,7 @@ function FollioGamesShell() {
       {/* Top Navigation Bar */}
       <header className="sticky top-0 z-30 bg-[#FAF9F6]/95 backdrop-blur-xs border-b border-[#E2DED5]">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 py-2.5 flex flex-wrap xl:flex-nowrap items-center justify-between gap-x-4 gap-y-2">
-          {/* Zone 1: Virtual balance + explanation left of Folio Games, Published by Chirag Patawari below Folio Games, Streak & Best Streak right of Folio Games */}
+          {/* Zone 1: Virtual balance + explanation left of Follio Games, Published by Chirag Patawari below Folio Games, Streak & Best Streak right of Follio Games */}
           <div className="flex flex-wrap sm:flex-nowrap items-center gap-3 shrink-0">
             <div className="flex flex-col items-start gap-1 max-w-[215px] shrink-0">
               <button
@@ -69,7 +69,7 @@ function FollioGamesShell() {
               className="flex flex-col items-start text-left shrink-0"
             >
               <span className="font-display text-lg sm:text-xl font-bold tracking-tight text-[#18181B] whitespace-nowrap leading-none">
-                Folio Games
+                Follio Games
               </span>
               <span className="text-[11px] font-medium text-[#57534E] whitespace-nowrap leading-tight mt-0.5">
                 Published by Chirag Patawari
@@ -202,7 +202,7 @@ function FollioGamesShell() {
 
       <footer className="border-t border-[#E2DED5] bg-[#FAF9F6]">
         <div className="max-w-6xl mx-auto px-4 sm:px-6 py-4 flex flex-wrap items-center justify-between gap-4 text-xs text-[#57534E]">
-          <span>Folio Games · Daily Puzzles &amp; Studio</span>
+          <span>Follio Games · Daily Puzzles &amp; Studio</span>
           <button
             type="button"
             onClick={() => setMuted(!muted)}
@@ -232,7 +232,7 @@ export default function App() {
   return (
     <ErrorBoundary>
       <GameStoreProvider>
-        <FolioGamesShell />
+        <FollioGamesShell />
       </GameStoreProvider>
     </ErrorBoundary>
   );
