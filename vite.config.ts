@@ -14,8 +14,8 @@ export default defineConfig(({ mode }) => {
         registerType: 'autoUpdate',
         includeAssets: ['favicon.ico', 'icon.svg', 'apple-touch-icon.png'],
         manifest: {
-          name: 'Folio Games',
-          short_name: 'Folio Games',
+          name: 'Follio Games',
+          short_name: 'Follio Games',
           description: 'Daily Puzzle Folio - Sudoku, Crossword, and Word Search',
           theme_color: '#FAF9F6',
           background_color: '#FAF9F6',
